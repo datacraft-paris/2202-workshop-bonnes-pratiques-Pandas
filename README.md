@@ -1,4 +1,10 @@
-# PANDAS : DES BONNES PRATIQUES
+<p align="center">
+  <img src="assets/datacraft_logo.svg" alt="Logo" width="337"/>
+</p>
+<br/>
+
+
+# PANDAS : DES BONNES PRATIQUES 2022/02/17
 Atelier sur des bonnes pratiques d'écriture avec Pandas, organisé par Francis Wolinski.
 
 Ce dépot composé de plusieurs fichiers csv et de deux notebooks a pour but d'initier au codage en **method chaining** avec la librairie Pandas.
